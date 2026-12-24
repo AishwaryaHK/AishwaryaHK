@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi there, I'm Aishwarya! 👋
 
-<!--
-**AishwaryaHK/AishwaryaHK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+### 👩‍💻 About Me
+- 🌱 I'm currently learning Python, Git and GitHub.
+- 💻 Interested in Software Development and UI/UX Design.
+- 🚀 Building projects to improve my technical skills.
+- 🎯 Working towards becoming a skilled software developer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Languages and Tools
+- Python
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
+- VS Code
+
+### 📌 Current Project
+**LifeOS – Personal Productivity Hub**
+
+A productivity application to manage tasks, habits, goals and daily activities.
+
+### 🌱 Currently Learning
+- Python Programming
+- Web Development
+- Git and GitHub
+- UI/UX Design
+
+### 📫 Connect With Me
+- GitHub: [@AishwaryaHK](https://github.com/AishwaryaHK)
+
+---
+⭐ Thanks for visiting my profile!
